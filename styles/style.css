@@ -1,0 +1,45 @@
+.container{
+    height: 800px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-content: center ;
+justify-content: space-between;
+
+}
+
+
+.BoxA {
+    border: solid 1px black;
+    
+    border-radius: 10px;
+        width: 200px;
+            height: 100px;
+            align-content: center;
+          text-align: start;
+        flex-direction: row-reverse;
+        }
+
+.Box1 {
+    
+    background-color: rgb(19, 125, 139);
+}
+
+.Box2 {
+    
+    background-color: rgb(133, 192, 202);
+}
+
+.Box3{
+    background-color: rgb(243, 160, 92);
+}
+
+.box1F{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.box2F{
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
